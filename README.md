@@ -15,6 +15,33 @@
 ```bash
 cd server
 npm install
+```
+
+#### 使用 PM2 管理（推荐）
+
+```bash
+# 启动服务
+npx pm2 start D:/lucky/Scaffold/server/index.js --name "ai-tutor"
+
+# 查看服务状态
+npx pm2 status
+
+# 查看日志
+npx pm2 logs ai-tutor
+
+# 重启服务
+npx pm2 restart ai-tutor
+
+# 停止服务
+npx pm2 stop ai-tutor
+
+# 删除服务
+npx pm2 delete ai-tutor
+```
+
+#### 直接启动（调试用）
+
+```bash
 npm start
 ```
 
